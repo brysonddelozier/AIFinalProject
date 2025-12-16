@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane fx:id="anchorPane" onKeyPressed="#moveSquareKeyPressed" prefHeight="1000.0" prefWidth="1750.0" xmlns="http://javafx.com/javafx/23" xmlns:fx="http://javafx.com/fxml/1" fx:controller="SnakeRoyale.SnakeRoyaleController">
+    <children>
+        <Button fx:id="startButton" layoutX="14.0" layoutY="14.0" mnemonicParsing="false" onAction="#start" text="Start" />
+        <Button fx:id="pauseButton" layoutX="66.0" layoutY="14.0" mnemonicParsing="false" onAction="#pause" text="Pause" />
+        <Button fx:id="resetButton" layoutX="124.0" layoutY="14.0" mnemonicParsing="false" onAction="#reset" text="Reset" />
+    </children>
+</AnchorPane>
